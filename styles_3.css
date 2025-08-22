@@ -1,0 +1,97 @@
+footer{
+    background-color: #2a4f6f;
+    height: 300px;
+    width: 1000px;
+
+}
+.text-left{
+    position: absolute;
+    width: 200px;
+    margin: 15px;
+    padding-left: 15px;
+    color: white;
+    font-size: 18px;
+    text-align: center;
+}
+.text-right{
+    padding-top:15px;
+    width: 200px;
+    margin: 15px;
+    padding-left: 365px;
+    color: white;
+    font-size: 18px;
+    text-align: center;
+}
+p:hover{
+    text-decoration: underline;
+    transition: color 0.5s ease;
+}
+.facebook{
+    display: inline-block;
+    position: absolute;
+    width: 65px;
+    height: 65px;
+    top: 75px;
+    left: 650px;
+}
+.facebook:hover{
+    display: inline-block;
+    position: absolute;
+    width: 65px;
+    height: 65px;
+    top: 75px;
+    left: 650px;
+    content: url("png/fb.png"); 
+    transition: color 0.5s ease;
+}
+.instagram{
+    display: inline-block;
+    position: absolute;
+    width: 65px;
+    height: 65px;
+    top: 75px;
+    left: 750px;
+}
+.instagram:hover{
+    display: inline-block;
+    position: absolute;
+    width: 65px;
+    height: 65px;
+    top: 75px;
+    left: 750px;
+    content: url("png/insta.png"); 
+    transition: color 0.5s ease;
+}
+.youtube{
+    display: inline-block;
+    position: absolute;
+    width: 65px;
+    height: 65px;
+    top: 75px;
+    left: 850px;
+}
+.youtube:hover{
+    display: inline-block;
+    position: absolute;
+    width: 65px;
+    height: 65px;
+    top: 75px;
+    left: 850px;
+    content: url("png/youtube.png"); 
+    transition: color 0.5s ease;
+}
+.line{
+    border: none;  
+    height: 2px;
+    width: 895px;         
+    background: #89a3b4;
+    position: absolute;
+    top: 210px;
+    left: 60px;
+}
+.lower_text{        
+    position: absolute;
+    top: 210px;
+    left: 415px;
+    color: white;
+}
